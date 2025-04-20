@@ -1,0 +1,1 @@
+# Special Dictionary\nHigh-performance map.

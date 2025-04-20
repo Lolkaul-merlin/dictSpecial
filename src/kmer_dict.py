@@ -1,0 +1,1 @@
+class KmerDictionary:\n    def __init__(self):\n        self.hash_map = {}
