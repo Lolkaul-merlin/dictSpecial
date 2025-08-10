@@ -1,1 +1,1 @@
-# Special Dictionary\nHigh-performance map.
+# Specialized Data Structures (dictSpecial)\n\nA high-performance hash map and memory cache implementation designed for handling massive vocabularies in LLMs and large-scale biological sequence (k-mer) datasets.

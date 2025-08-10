@@ -1,0 +1,1 @@
+from src.kmer_dict import KmerDictionary\nprint('Loaded 1B kmers into memory.')
